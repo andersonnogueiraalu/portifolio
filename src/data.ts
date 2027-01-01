@@ -1,0 +1,5 @@
+import profile from '../content/profile.json'; import projects from '../content/projects.json'; import rawTopics from '../content/interview-nodes.json'; import type {Topic,Project} from './types';
+export {profile}; export const projectData=projects as Project[]; export const topics=(rawTopics as {nodes:Topic[]}).nodes;
+export const categories=[...new Set(topics.map(t=>t.category))].sort();
+export function filterTopics(items:Topic[],query:string,category:string,level:string){const q=query.trim().toLocaleLowerCase('pt-BR');return items.filter(t=>(!q||[t.label,t.summary,t.category,...t.tags].join(' ').toLocaleLowerCase('pt-BR').includes(q))&&(!category||t.category===category)&&(!level||t.level===level));}
+export function graphEdges(items:Topic[]){const ids=new Set(items.map(n=>n.id));const seen=new Set<string>();return items.flatMap(n=>n.relatedIds.filter(id=>ids.has(id)).map(id=>{const key=[n.id,id].sort().join(':');if(seen.has(key))return null;seen.add(key);return {source:n.id,target:id};}).filter(Boolean) as {source:string;target:string}[]);}

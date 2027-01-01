@@ -1,0 +1,2138 @@
+{
+  "center": "Java Backend",
+  "editorialStatus": "Conteúdo editorial inicial: respostas complementadas para estudo e revisão humana antes de publicação",
+  "nodes": [
+    {
+      "id": "n1",
+      "label": "OOP",
+      "category": "Java Core",
+      "level": "fundamentos",
+      "summary": "Programação orientada a objetos organiza o software em torno de objetos que encapsulam estado e comportamento",
+      "questions": [
+        {
+          "question": "Como você explicaria OOP em uma entrevista Java Backend?",
+          "answer": "Programação orientada a objetos organiza o software em torno de objetos que encapsulam estado e comportamento. Em Java, seus pilares são encapsulamento, abstração, herança e polimorfismo. Em backend, uso interfaces e composição para separar contratos de implementações; herança deve representar uma relação consistente de substituição. O trade-off é equilibrar extensibilidade com complexidade."
+        },
+        {
+          "question": "Quando usar ou evitar OOP?",
+          "answer": "Use OOP quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n2",
+        "n3"
+      ],
+      "tags": [
+        "Java Core",
+        "Java"
+      ]
+    },
+    {
+      "id": "n2",
+      "label": "Encapsulamento",
+      "category": "Java Core",
+      "level": "intermediário",
+      "summary": "Encapsulamento protege o estado interno e expõe operações por meio de uma API controlada",
+      "questions": [
+        {
+          "question": "Como você explicaria Encapsulamento em uma entrevista Java Backend?",
+          "answer": "Encapsulamento protege o estado interno e expõe operações por meio de uma API controlada. Em Java, campos privados e métodos que preservam invariantes evitam que qualquer consumidor coloque o objeto em um estado inválido. Não é apenas gerar getters e setters: é concentrar regras junto aos dados que elas protegem."
+        },
+        {
+          "question": "Quando usar ou evitar Encapsulamento?",
+          "answer": "Use Encapsulamento quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n1",
+        "n3"
+      ],
+      "tags": [
+        "Java Core",
+        "Java"
+      ]
+    },
+    {
+      "id": "n3",
+      "label": "Herança",
+      "category": "Java Core",
+      "level": "avançado",
+      "summary": "Herança permite especializar um tipo a partir de outro e reutilizar comportamento",
+      "questions": [
+        {
+          "question": "Como você explicaria Herança em uma entrevista Java Backend?",
+          "answer": "Herança permite especializar um tipo a partir de outro e reutilizar comportamento. Deve ser usada quando a relação representa substituição válida, respeitando o contrato do tipo base. Quando a intenção é apenas reutilizar código, composição costuma produzir acoplamento menor e evolução mais segura."
+        },
+        {
+          "question": "Quando usar ou evitar Herança?",
+          "answer": "Use Herança quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n1",
+        "n2"
+      ],
+      "tags": [
+        "Java Core",
+        "Java"
+      ]
+    },
+    {
+      "id": "n4",
+      "label": "Polimorfismo",
+      "category": "Java Core",
+      "level": "fundamentos",
+      "summary": "Polimorfismo permite tratar implementações diferentes por meio de um contrato comum",
+      "questions": [
+        {
+          "question": "Como você explicaria Polimorfismo em uma entrevista Java Backend?",
+          "answer": "Polimorfismo permite tratar implementações diferentes por meio de um contrato comum. Em Java, interfaces e sobrescrita de métodos permitem que o chamador dependa da abstração e não da classe concreta. Isso facilita trocar estratégias e testar comportamentos sem condicional por tipo."
+        },
+        {
+          "question": "Quando usar ou evitar Polimorfismo?",
+          "answer": "Use Polimorfismo quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n1",
+        "n2"
+      ],
+      "tags": [
+        "Java Core",
+        "Java"
+      ]
+    },
+    {
+      "id": "n5",
+      "label": "Interfaces",
+      "category": "Java Core",
+      "level": "intermediário",
+      "summary": "Interfaces definem contratos que podem ter várias implementações",
+      "questions": [
+        {
+          "question": "Como você explicaria Interfaces em uma entrevista Java Backend?",
+          "answer": "Interfaces definem contratos que podem ter várias implementações. Em backend, ajudam a separar domínio de infraestrutura e habilitam substituição de adaptadores. Devem representar capacidades coesas; interfaces genéricas demais criam contratos frágeis."
+        },
+        {
+          "question": "Quando usar ou evitar Interfaces?",
+          "answer": "Use Interfaces quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n1",
+        "n2"
+      ],
+      "tags": [
+        "Java Core",
+        "Java"
+      ]
+    },
+    {
+      "id": "n6",
+      "label": "Generics",
+      "category": "Java Core",
+      "level": "avançado",
+      "summary": "Generics permitem parametrizar tipos e detectar incompatibilidades em compilação, reduzindo casts",
+      "questions": [
+        {
+          "question": "Como você explicaria Generics em uma entrevista Java Backend?",
+          "answer": "Generics permitem parametrizar tipos e detectar incompatibilidades em compilação, reduzindo casts. Java usa type erasure, então parâmetros genéricos não ficam disponíveis como tipos reificados em runtime. PECS resume o uso de wildcards: producer extends, consumer super."
+        },
+        {
+          "question": "Quando usar ou evitar Generics?",
+          "answer": "Use Generics quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": "static <T> T primeiro(List<T> valores) {\n    if (valores.isEmpty()) {\n        throw new IllegalArgumentException(\"Lista vazia\");\n    }\n    return valores.get(0);\n}",
+      "relatedIds": [
+        "n1",
+        "n2"
+      ],
+      "tags": [
+        "Java Core",
+        "Java"
+      ]
+    },
+    {
+      "id": "n7",
+      "label": "Collections",
+      "category": "Java Core",
+      "level": "fundamentos",
+      "summary": "A Collections Framework oferece estruturas com contratos distintos",
+      "questions": [
+        {
+          "question": "Como você explicaria Collections em uma entrevista Java Backend?",
+          "answer": "A Collections Framework oferece estruturas com contratos distintos. List preserva ordem e permite duplicatas; Set representa unicidade; Queue modela processamento em fila; Map associa chaves a valores. A escolha depende de operações dominantes, ordenação, concorrência e custo de memória. HashMap oferece acesso médio constante, mas não garante ordem."
+        },
+        {
+          "question": "Quando usar ou evitar Collections?",
+          "answer": "Use Collections quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n1",
+        "n2"
+      ],
+      "tags": [
+        "Java Core",
+        "Java"
+      ]
+    },
+    {
+      "id": "n8",
+      "label": "HashMap",
+      "category": "Java Core",
+      "level": "intermediário",
+      "summary": "HashMap implementa Map com tabela hash e oferece operações de busca, inserção e remoção em tempo médio constante, sob boa distribuição de hashes",
+      "questions": [
+        {
+          "question": "Como você explicaria HashMap em uma entrevista Java Backend?",
+          "answer": "HashMap implementa Map com tabela hash e oferece operações de busca, inserção e remoção em tempo médio constante, sob boa distribuição de hashes. Não garante ordem e não é thread-safe. Chaves devem manter equals e hashCode consistentes e não mudar de forma que altere o hash enquanto estiverem no mapa."
+        },
+        {
+          "question": "Quando usar ou evitar HashMap?",
+          "answer": "Use HashMap quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": "Map<String, Integer> tentativas = new HashMap<>();\ntentativas.merge(\"pedido-42\", 1, Integer::sum);\n\nint total = tentativas.getOrDefault(\"pedido-42\", 0);",
+      "relatedIds": [
+        "n1",
+        "n2"
+      ],
+      "tags": [
+        "Java Core",
+        "Java"
+      ]
+    },
+    {
+      "id": "n9",
+      "label": "equals e hashCode",
+      "category": "Java Core",
+      "level": "avançado",
+      "summary": "equals define igualdade lógica entre objetos; hashCode fornece o valor usado por estruturas hash",
+      "questions": [
+        {
+          "question": "Como você explicaria equals e hashCode em uma entrevista Java Backend?",
+          "answer": "equals define igualdade lógica entre objetos; hashCode fornece o valor usado por estruturas hash. O contrato exige que objetos iguais tenham o mesmo hashCode. Ao sobrescrever um, normalmente sobrescreva o outro e use os mesmos campos relevantes, evitando campos mutáveis como chave."
+        },
+        {
+          "question": "Quando usar ou evitar equals e hashCode?",
+          "answer": "Use equals e hashCode quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n1",
+        "n2"
+      ],
+      "tags": [
+        "Java Core",
+        "Java"
+      ]
+    },
+    {
+      "id": "n10",
+      "label": "Streams",
+      "category": "Java Core",
+      "level": "fundamentos",
+      "summary": "Streams permitem expressar operações sobre sequências de dados em pipeline, com operações intermediárias lazy e operações terminais que disparam o processamento",
+      "questions": [
+        {
+          "question": "Como você explicaria Streams em uma entrevista Java Backend?",
+          "answer": "Streams permitem expressar operações sobre sequências de dados em pipeline, com operações intermediárias lazy e operações terminais que disparam o processamento. São úteis para mapear, filtrar e agregar coleções. Evito efeitos colaterais, pipelines excessivamente complexos e paralelismo sem medição."
+        },
+        {
+          "question": "Quando usar ou evitar Streams?",
+          "answer": "Use Streams quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": "List<String> ativos = usuarios.stream()\n    .filter(Usuario::ativo)\n    .map(Usuario::nome)\n    .sorted()\n    .toList();",
+      "relatedIds": [
+        "n1",
+        "n2"
+      ],
+      "tags": [
+        "Java Core",
+        "Java"
+      ]
+    },
+    {
+      "id": "n11",
+      "label": "Optional",
+      "category": "Java Core",
+      "level": "intermediário",
+      "summary": "Optional representa explicitamente a possibilidade de ausência de um valor, principalmente em retornos",
+      "questions": [
+        {
+          "question": "Como você explicaria Optional em uma entrevista Java Backend?",
+          "answer": "Optional representa explicitamente a possibilidade de ausência de um valor, principalmente em retornos. Métodos como map, flatMap, orElseGet e orElseThrow tornam o fluxo de ausência visível. Evite usá-lo indiscriminadamente em campos de entidades, parâmetros ou para substituir toda validação."
+        },
+        {
+          "question": "Quando usar ou evitar Optional?",
+          "answer": "Use Optional quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n1",
+        "n2"
+      ],
+      "tags": [
+        "Java Core",
+        "Java"
+      ]
+    },
+    {
+      "id": "n12",
+      "label": "Records",
+      "category": "Java Core",
+      "level": "avançado",
+      "summary": "Records são classes de dados concisas, com componentes finais e métodos equals, hashCode e toString gerados",
+      "questions": [
+        {
+          "question": "Como você explicaria Records em uma entrevista Java Backend?",
+          "answer": "Records são classes de dados concisas, com componentes finais e métodos equals, hashCode e toString gerados. São úteis para DTOs e valores imutáveis, mas não substituem entidades mutáveis de ORM nem devem carregar lógica incompatível com sua semântica de valor."
+        },
+        {
+          "question": "Quando usar ou evitar Records?",
+          "answer": "Use Records quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": "public record PedidoResumo(\n    UUID id,\n    BigDecimal total,\n    Instant criadoEm\n) {}",
+      "relatedIds": [
+        "n1",
+        "n2"
+      ],
+      "tags": [
+        "Java Core",
+        "Java"
+      ]
+    },
+    {
+      "id": "n13",
+      "label": "Imutabilidade",
+      "category": "Java Core",
+      "level": "fundamentos",
+      "summary": "Imutabilidade significa que o estado de um objeto não muda após sua construção",
+      "questions": [
+        {
+          "question": "Como você explicaria Imutabilidade em uma entrevista Java Backend?",
+          "answer": "Imutabilidade significa que o estado de um objeto não muda após sua construção. Facilita raciocínio, compartilhamento entre threads e previsibilidade. Em Java, use campos final, construtores que validam invariantes e cópias defensivas para coleções mutáveis."
+        },
+        {
+          "question": "Quando usar ou evitar Imutabilidade?",
+          "answer": "Use Imutabilidade quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n1",
+        "n2"
+      ],
+      "tags": [
+        "Java Core",
+        "Java"
+      ]
+    },
+    {
+      "id": "n14",
+      "label": "JVM",
+      "category": "JVM e Performance",
+      "level": "intermediário",
+      "summary": "A JVM executa bytecode e administra memória, carregamento de classes, threads e otimizações JIT",
+      "questions": [
+        {
+          "question": "Como você explicaria JVM em uma entrevista Java Backend?",
+          "answer": "A JVM executa bytecode e administra memória, carregamento de classes, threads e otimizações JIT. Para diagnosticar problemas, observo heap, garbage collection, threads e métricas de latência. Ajustes de JVM devem partir de evidências e perfil de carga, não de parâmetros copiados."
+        },
+        {
+          "question": "Quando usar ou evitar JVM?",
+          "answer": "Use JVM quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n15",
+        "n16"
+      ],
+      "tags": [
+        "JVM e Performance",
+        "Java"
+      ]
+    },
+    {
+      "id": "n15",
+      "label": "Heap e Stack",
+      "category": "JVM e Performance",
+      "level": "avançado",
+      "summary": "Heap armazena objetos e arrays gerenciados pelo coletor; cada thread possui uma stack com frames de chamadas, variáveis locais e referências",
+      "questions": [
+        {
+          "question": "Como você explicaria Heap e Stack em uma entrevista Java Backend?",
+          "answer": "Heap armazena objetos e arrays gerenciados pelo coletor; cada thread possui uma stack com frames de chamadas, variáveis locais e referências. StackOverflowError costuma indicar profundidade excessiva de chamadas, enquanto pressão de heap pode causar pausas ou OutOfMemoryError."
+        },
+        {
+          "question": "Quando usar ou evitar Heap e Stack?",
+          "answer": "Use Heap e Stack quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n14",
+        "n16"
+      ],
+      "tags": [
+        "JVM e Performance",
+        "Java"
+      ]
+    },
+    {
+      "id": "n16",
+      "label": "Garbage Collector",
+      "category": "JVM e Performance",
+      "level": "fundamentos",
+      "summary": "O coletor de lixo identifica objetos não alcançáveis e recupera sua memória",
+      "questions": [
+        {
+          "question": "Como você explicaria Garbage Collector em uma entrevista Java Backend?",
+          "answer": "O coletor de lixo identifica objetos não alcançáveis e recupera sua memória. A JVM oferece coletores com diferentes objetivos de latência e throughput. Diagnóstico envolve logs de GC, heap dumps, taxa de alocação e retenção; vazamentos em Java normalmente são referências mantidas indevidamente."
+        },
+        {
+          "question": "Quando usar ou evitar Garbage Collector?",
+          "answer": "Use Garbage Collector quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n14",
+        "n15"
+      ],
+      "tags": [
+        "JVM e Performance",
+        "Java"
+      ]
+    },
+    {
+      "id": "n17",
+      "label": "JIT",
+      "category": "JVM e Performance",
+      "level": "intermediário",
+      "summary": "O compilador Just-In-Time otimiza trechos frequentemente executados, convertendo bytecode em código nativo durante a execução",
+      "questions": [
+        {
+          "question": "Como você explicaria JIT em uma entrevista Java Backend?",
+          "answer": "O compilador Just-In-Time otimiza trechos frequentemente executados, convertendo bytecode em código nativo durante a execução. Aquecimento da aplicação, perfil de carga e comportamento de compilação podem influenciar latência inicial. Microbenchmarks precisam considerar warm-up e ferramentas apropriadas."
+        },
+        {
+          "question": "Quando usar ou evitar JIT?",
+          "answer": "Use JIT quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n14",
+        "n15"
+      ],
+      "tags": [
+        "JVM e Performance",
+        "Java"
+      ]
+    },
+    {
+      "id": "n18",
+      "label": "ClassLoader",
+      "category": "JVM e Performance",
+      "level": "avançado",
+      "summary": "ClassLoaders carregam classes sob demanda e definem namespaces e isolamento de tipos",
+      "questions": [
+        {
+          "question": "Como você explicaria ClassLoader em uma entrevista Java Backend?",
+          "answer": "ClassLoaders carregam classes sob demanda e definem namespaces e isolamento de tipos. A delegação parent-first é comum, mas ambientes de aplicação e plugins podem usar estratégias diferentes. Problemas de ClassCastException podem ocorrer quando classes de mesmo nome são carregadas por classloaders distintos."
+        },
+        {
+          "question": "Quando usar ou evitar ClassLoader?",
+          "answer": "Use ClassLoader quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n14",
+        "n15"
+      ],
+      "tags": [
+        "JVM e Performance",
+        "Java"
+      ]
+    },
+    {
+      "id": "n19",
+      "label": "Profiling",
+      "category": "JVM e Performance",
+      "level": "fundamentos",
+      "summary": "Profiling mede onde aplicação consome CPU, memória, alocações, locks e tempo",
+      "questions": [
+        {
+          "question": "Como você explicaria Profiling em uma entrevista Java Backend?",
+          "answer": "Profiling mede onde aplicação consome CPU, memória, alocações, locks e tempo. É uma técnica de diagnóstico para localizar gargalos antes de otimizar. Faça medições representativas, compare antes e depois e considere overhead da ferramenta."
+        },
+        {
+          "question": "Quando usar ou evitar Profiling?",
+          "answer": "Use Profiling quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n14",
+        "n15"
+      ],
+      "tags": [
+        "JVM e Performance",
+        "Java"
+      ]
+    },
+    {
+      "id": "n20",
+      "label": "Threads",
+      "category": "Concorrência",
+      "level": "intermediário",
+      "summary": "Thread é uma unidade de execução concorrente",
+      "questions": [
+        {
+          "question": "Como você explicaria Threads em uma entrevista Java Backend?",
+          "answer": "Thread é uma unidade de execução concorrente. Criar threads diretamente em grande escala pode consumir memória e recursos do sistema operacional. Em aplicações, prefira gerenciar tarefas com executors ou virtual threads conforme o tipo de carga e os limites das dependências."
+        },
+        {
+          "question": "Quando usar ou evitar Threads?",
+          "answer": "Use Threads quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n21",
+        "n22"
+      ],
+      "tags": [
+        "Concorrência",
+        "Java"
+      ]
+    },
+    {
+      "id": "n21",
+      "label": "synchronized",
+      "category": "Concorrência",
+      "level": "avançado",
+      "summary": "synchronized usa monitor intrínseco para garantir exclusão mútua e visibilidade de memória entre threads",
+      "questions": [
+        {
+          "question": "Como você explicaria synchronized em uma entrevista Java Backend?",
+          "answer": "synchronized usa monitor intrínseco para garantir exclusão mútua e visibilidade de memória entre threads. O lock é liberado automaticamente ao sair do bloco, inclusive por exceção. Seções críticas longas reduzem paralelismo e podem gerar contenção."
+        },
+        {
+          "question": "Quando usar ou evitar synchronized?",
+          "answer": "Use synchronized quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n20",
+        "n22"
+      ],
+      "tags": [
+        "Concorrência",
+        "Java"
+      ]
+    },
+    {
+      "id": "n22",
+      "label": "volatile",
+      "category": "Concorrência",
+      "level": "fundamentos",
+      "summary": "volatile garante visibilidade de escritas entre threads e certas regras de ordenação de memória, mas não torna operações compostas como incremento atômicas",
+      "questions": [
+        {
+          "question": "Como você explicaria volatile em uma entrevista Java Backend?",
+          "answer": "volatile garante visibilidade de escritas entre threads e certas regras de ordenação de memória, mas não torna operações compostas como incremento atômicas. Para contadores concorrentes, use AtomicInteger ou sincronização apropriada."
+        },
+        {
+          "question": "Quando usar ou evitar volatile?",
+          "answer": "Use volatile quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n20",
+        "n21"
+      ],
+      "tags": [
+        "Concorrência",
+        "Java"
+      ]
+    },
+    {
+      "id": "n23",
+      "label": "Locks",
+      "category": "Concorrência",
+      "level": "intermediário",
+      "summary": "Locks explícitos, como ReentrantLock, oferecem recursos como tryLock, interrupção e condições",
+      "questions": [
+        {
+          "question": "Como você explicaria Locks em uma entrevista Java Backend?",
+          "answer": "Locks explícitos, como ReentrantLock, oferecem recursos como tryLock, interrupção e condições. Devem ser liberados em finally para evitar deadlocks por esquecimento. Antes de introduzi-los, avalie estruturas concorrentes ou imutabilidade."
+        },
+        {
+          "question": "Quando usar ou evitar Locks?",
+          "answer": "Use Locks quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n20",
+        "n21"
+      ],
+      "tags": [
+        "Concorrência",
+        "Java"
+      ]
+    },
+    {
+      "id": "n24",
+      "label": "Executors",
+      "category": "Concorrência",
+      "level": "avançado",
+      "summary": "ExecutorService separa submissão de tarefas do mecanismo que as executa",
+      "questions": [
+        {
+          "question": "Como você explicaria Executors em uma entrevista Java Backend?",
+          "answer": "ExecutorService separa submissão de tarefas do mecanismo que as executa. Pools limitam concorrência e reutilizam threads; tamanho e fila devem ser dimensionados para CPU, I/O e capacidade das dependências. Encerramento gracioso e propagação de falhas são parte do ciclo de vida."
+        },
+        {
+          "question": "Quando usar ou evitar Executors?",
+          "answer": "Use Executors quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n20",
+        "n21"
+      ],
+      "tags": [
+        "Concorrência",
+        "Java"
+      ]
+    },
+    {
+      "id": "n25",
+      "label": "CompletableFuture",
+      "category": "Concorrência",
+      "level": "fundamentos",
+      "summary": "CompletableFuture representa um resultado assíncrono e permite compor etapas com thenApply, thenCompose e tratamento de falhas",
+      "questions": [
+        {
+          "question": "Como você explicaria CompletableFuture em uma entrevista Java Backend?",
+          "answer": "CompletableFuture representa um resultado assíncrono e permite compor etapas com thenApply, thenCompose e tratamento de falhas. thenCompose evita futuros aninhados. É importante definir executor, timeout, propagação de contexto e tratamento de exceções; async sem executor explícito pode usar o common pool."
+        },
+        {
+          "question": "Quando usar ou evitar CompletableFuture?",
+          "answer": "Use CompletableFuture quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": "CompletableFuture<Perfil> perfil =\n    cliente.buscarUsuario(id)\n        .thenCompose(usuario -> cliente.buscarPerfil(usuario.perfilId()))\n        .orTimeout(2, TimeUnit.SECONDS);",
+      "relatedIds": [
+        "n20",
+        "n21"
+      ],
+      "tags": [
+        "Concorrência",
+        "Java"
+      ]
+    },
+    {
+      "id": "n26",
+      "label": "Virtual Threads",
+      "category": "Concorrência",
+      "level": "intermediário",
+      "summary": "Virtual threads, disponíveis de forma estável a partir do Java 21, tornam mais econômico executar muitas tarefas bloqueantes",
+      "questions": [
+        {
+          "question": "Como você explicaria Virtual Threads em uma entrevista Java Backend?",
+          "answer": "Virtual threads, disponíveis de forma estável a partir do Java 21, tornam mais econômico executar muitas tarefas bloqueantes. Não aceleram CPU-bound e não removem limites de banco, APIs ou pools externos. Use executors virtuais para tarefas por requisição quando o modelo de bloqueio for apropriado."
+        },
+        {
+          "question": "Quando usar ou evitar Virtual Threads?",
+          "answer": "Use Virtual Threads quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": "try (var executor = Executors.newVirtualThreadPerTaskExecutor()) {\n    Future<String> resposta = executor.submit(cliente::consultar);\n    System.out.println(resposta.get());\n}",
+      "relatedIds": [
+        "n20",
+        "n21"
+      ],
+      "tags": [
+        "Concorrência",
+        "Java"
+      ]
+    },
+    {
+      "id": "n27",
+      "label": "IoC e DI",
+      "category": "Spring",
+      "level": "avançado",
+      "summary": "Inversão de controle transfere à infraestrutura a criação e o ciclo de vida de componentes; injeção de dependência fornece colaboradores a uma classe",
+      "questions": [
+        {
+          "question": "Como você explicaria IoC e DI em uma entrevista Java Backend?",
+          "answer": "Inversão de controle transfere à infraestrutura a criação e o ciclo de vida de componentes; injeção de dependência fornece colaboradores a uma classe. No Spring, construtores explícitos tornam dependências claras e favorecem testes sem acoplamento ao container."
+        },
+        {
+          "question": "Quando usar ou evitar IoC e DI?",
+          "answer": "Use IoC e DI quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n28",
+        "n29"
+      ],
+      "tags": [
+        "Spring",
+        "Java"
+      ]
+    },
+    {
+      "id": "n28",
+      "label": "Spring Boot",
+      "category": "Spring",
+      "level": "fundamentos",
+      "summary": "Spring Boot simplifica a criação de aplicações Spring com auto-configuração, starters e servidor embarcado",
+      "questions": [
+        {
+          "question": "Como você explicaria Spring Boot em uma entrevista Java Backend?",
+          "answer": "Spring Boot simplifica a criação de aplicações Spring com auto-configuração, starters e servidor embarcado. A auto-configuração é condicionada ao classpath e às propriedades. Em serviços, mantenho configuração explícita para pontos críticos, separo camadas e valido o contexto com testes."
+        },
+        {
+          "question": "Quando usar ou evitar Spring Boot?",
+          "answer": "Use Spring Boot quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n27",
+        "n29"
+      ],
+      "tags": [
+        "Spring",
+        "Java"
+      ]
+    },
+    {
+      "id": "n29",
+      "label": "Spring MVC",
+      "category": "Spring",
+      "level": "intermediário",
+      "summary": "Spring MVC implementa o modelo web servlet, com DispatcherServlet, controllers, conversores e validação",
+      "questions": [
+        {
+          "question": "Como você explicaria Spring MVC em uma entrevista Java Backend?",
+          "answer": "Spring MVC implementa o modelo web servlet, com DispatcherServlet, controllers, conversores e validação. É adequado a aplicações request/response tradicionais. A escolha entre MVC e WebFlux depende do modelo de I/O e da cadeia de dependências, não apenas de volume de requisições."
+        },
+        {
+          "question": "Quando usar ou evitar Spring MVC?",
+          "answer": "Use Spring MVC quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n27",
+        "n28"
+      ],
+      "tags": [
+        "Spring",
+        "Java"
+      ]
+    },
+    {
+      "id": "n30",
+      "label": "Spring Data JPA",
+      "category": "Spring",
+      "level": "avançado",
+      "summary": "Spring Data JPA reduz código repetitivo de persistência com repositórios, métodos derivados e consultas declaradas",
+      "questions": [
+        {
+          "question": "Como você explicaria Spring Data JPA em uma entrevista Java Backend?",
+          "answer": "Spring Data JPA reduz código repetitivo de persistência com repositórios, métodos derivados e consultas declaradas. Não elimina a necessidade de compreender SQL, transações, fetch e paginação. Repositórios devem permanecer alinhados às fronteiras do domínio."
+        },
+        {
+          "question": "Quando usar ou evitar Spring Data JPA?",
+          "answer": "Use Spring Data JPA quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n27",
+        "n28"
+      ],
+      "tags": [
+        "Spring",
+        "Java"
+      ]
+    },
+    {
+      "id": "n31",
+      "label": "Spring Security",
+      "category": "Spring",
+      "level": "fundamentos",
+      "summary": "Spring Security fornece autenticação, autorização e proteções para aplicações Spring",
+      "questions": [
+        {
+          "question": "Como você explicaria Spring Security em uma entrevista Java Backend?",
+          "answer": "Spring Security fornece autenticação, autorização e proteções para aplicações Spring. A configuração deve definir claramente cadeia de filtros, mecanismo de autenticação, regras por rota e tratamento de CORS/CSRF conforme o tipo de cliente. Testes devem cobrir acessos permitidos e negados."
+        },
+        {
+          "question": "Quando usar ou evitar Spring Security?",
+          "answer": "Use Spring Security quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n27",
+        "n28"
+      ],
+      "tags": [
+        "Spring",
+        "Java"
+      ]
+    },
+    {
+      "id": "n32",
+      "label": "@Transactional",
+      "category": "Spring",
+      "level": "intermediário",
+      "summary": "@Transactional delimita uma transação gerenciada pelo Spring",
+      "questions": [
+        {
+          "question": "Como você explicaria @Transactional em uma entrevista Java Backend?",
+          "answer": "@Transactional delimita uma transação gerenciada pelo Spring. A semântica depende de proxy, propagação, isolamento e regras de rollback; chamadas internas no mesmo objeto podem não atravessar o proxy. Evite transações longas e chamadas remotas dentro da transação."
+        },
+        {
+          "question": "Quando usar ou evitar @Transactional?",
+          "answer": "Use @Transactional quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": "@Service\nclass TransferenciaService {\n    @Transactional\n    public void transferir(Conta origem, Conta destino, BigDecimal valor) {\n        origem.debitar(valor);\n        destino.creditar(valor);\n    }\n}",
+      "relatedIds": [
+        "n27",
+        "n28"
+      ],
+      "tags": [
+        "Spring",
+        "Java"
+      ]
+    },
+    {
+      "id": "n33",
+      "label": "Bean Scopes",
+      "category": "Spring",
+      "level": "avançado",
+      "summary": "Scopes definem o ciclo de vida de beans no container Spring",
+      "questions": [
+        {
+          "question": "Como você explicaria Bean Scopes em uma entrevista Java Backend?",
+          "answer": "Scopes definem o ciclo de vida de beans no container Spring. Singleton é o padrão e significa uma instância por container, não necessariamente thread-safe. Request e session scopes vinculam instâncias ao ciclo web; estado mutável em singleton exige cuidado concorrente."
+        },
+        {
+          "question": "Quando usar ou evitar Bean Scopes?",
+          "answer": "Use Bean Scopes quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n27",
+        "n28"
+      ],
+      "tags": [
+        "Spring",
+        "Java"
+      ]
+    },
+    {
+      "id": "n34",
+      "label": "Auto-configuration",
+      "category": "Spring",
+      "level": "fundamentos",
+      "summary": "Auto-configuration registra componentes com base em classpath, propriedades e condições",
+      "questions": [
+        {
+          "question": "Como você explicaria Auto-configuration em uma entrevista Java Backend?",
+          "answer": "Auto-configuration registra componentes com base em classpath, propriedades e condições. Ajuda a iniciar projetos rapidamente, mas deve ser compreendida para evitar configurações implícitas inesperadas. Relatórios de condições e propriedades explícitas ajudam no diagnóstico."
+        },
+        {
+          "question": "Quando usar ou evitar Auto-configuration?",
+          "answer": "Use Auto-configuration quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n27",
+        "n28"
+      ],
+      "tags": [
+        "Spring",
+        "Java"
+      ]
+    },
+    {
+      "id": "n35",
+      "label": "REST",
+      "category": "APIs",
+      "level": "intermediário",
+      "summary": "REST é um estilo arquitetural baseado em recursos, representações e semântica uniforme do protocolo HTTP",
+      "questions": [
+        {
+          "question": "Como você explicaria REST em uma entrevista Java Backend?",
+          "answer": "REST é um estilo arquitetural baseado em recursos, representações e semântica uniforme do protocolo HTTP. Uma API consistente usa métodos e status adequados, contratos previsíveis, validação e versionamento compatível. Idempotência e cacheabilidade precisam ser consideradas no desenho."
+        },
+        {
+          "question": "Quando usar ou evitar REST?",
+          "answer": "Use REST quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n36",
+        "n37"
+      ],
+      "tags": [
+        "APIs",
+        "Java"
+      ]
+    },
+    {
+      "id": "n36",
+      "label": "HTTP Status",
+      "category": "APIs",
+      "level": "avançado",
+      "summary": "Status HTTP comunica o resultado semântico de uma requisição",
+      "questions": [
+        {
+          "question": "Como você explicaria HTTP Status em uma entrevista Java Backend?",
+          "answer": "Status HTTP comunica o resultado semântico de uma requisição. Use 2xx para sucesso, 3xx para redirecionamento, 4xx para problemas atribuíveis à requisição/cliente e 5xx para falhas no servidor ou dependências. Contratos consistentes facilitam clientes, observabilidade e tratamento de erros."
+        },
+        {
+          "question": "Quando usar ou evitar HTTP Status?",
+          "answer": "Use HTTP Status quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n35",
+        "n37"
+      ],
+      "tags": [
+        "APIs",
+        "Java"
+      ]
+    },
+    {
+      "id": "n37",
+      "label": "Idempotência HTTP",
+      "category": "APIs",
+      "level": "fundamentos",
+      "summary": "Uma operação é idempotente quando repeti-la produz o mesmo efeito pretendido no servidor",
+      "questions": [
+        {
+          "question": "Como você explicaria Idempotência HTTP em uma entrevista Java Backend?",
+          "answer": "Uma operação é idempotente quando repeti-la produz o mesmo efeito pretendido no servidor. GET, PUT e DELETE são definidos como idempotentes na semântica HTTP; POST normalmente não é. Para operações financeiras ou de criação, chaves de idempotência podem prevenir duplicidade em retries."
+        },
+        {
+          "question": "Quando usar ou evitar Idempotência HTTP?",
+          "answer": "Use Idempotência HTTP quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n35",
+        "n36"
+      ],
+      "tags": [
+        "APIs",
+        "Java"
+      ]
+    },
+    {
+      "id": "n38",
+      "label": "OpenAPI",
+      "category": "APIs",
+      "level": "intermediário",
+      "summary": "OpenAPI descreve contratos HTTP em formato legível por máquinas, incluindo rotas, schemas, parâmetros e respostas",
+      "questions": [
+        {
+          "question": "Como você explicaria OpenAPI em uma entrevista Java Backend?",
+          "answer": "OpenAPI descreve contratos HTTP em formato legível por máquinas, incluindo rotas, schemas, parâmetros e respostas. Permite gerar documentação e clientes, apoiar testes de contrato e alinhar consumidores. O contrato deve acompanhar a implementação e explicitar erros e compatibilidade."
+        },
+        {
+          "question": "Quando usar ou evitar OpenAPI?",
+          "answer": "Use OpenAPI quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n35",
+        "n36"
+      ],
+      "tags": [
+        "APIs",
+        "Java"
+      ]
+    },
+    {
+      "id": "n39",
+      "label": "Paginação",
+      "category": "APIs",
+      "level": "avançado",
+      "summary": "Paginação limita o volume retornado por uma consulta",
+      "questions": [
+        {
+          "question": "Como você explicaria Paginação em uma entrevista Java Backend?",
+          "answer": "Paginação limita o volume retornado por uma consulta. Offset/limit é simples, mas páginas profundas podem ficar caras e sofrer inconsistência com alterações concorrentes. Cursor/keyset pagination escala melhor para navegação sequencial e ordenação estável."
+        },
+        {
+          "question": "Quando usar ou evitar Paginação?",
+          "answer": "Use Paginação quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n35",
+        "n36"
+      ],
+      "tags": [
+        "APIs",
+        "Java"
+      ]
+    },
+    {
+      "id": "n40",
+      "label": "Versionamento de APIs",
+      "category": "APIs",
+      "level": "fundamentos",
+      "summary": "Versionamento permite evoluir contratos sem quebrar consumidores",
+      "questions": [
+        {
+          "question": "Como você explicaria Versionamento de APIs em uma entrevista Java Backend?",
+          "answer": "Versionamento permite evoluir contratos sem quebrar consumidores. Prefira mudanças aditivas e compatíveis sempre que possível; mudanças incompatíveis exigem estratégia de migração, comunicação e período de coexistência. Versionar não substitui governança de contrato."
+        },
+        {
+          "question": "Quando usar ou evitar Versionamento de APIs?",
+          "answer": "Use Versionamento de APIs quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n35",
+        "n36"
+      ],
+      "tags": [
+        "APIs",
+        "Java"
+      ]
+    },
+    {
+      "id": "n41",
+      "label": "SOLID",
+      "category": "Arquitetura",
+      "level": "intermediário",
+      "summary": "SOLID reúne cinco princípios para reduzir acoplamento e tornar mudanças localizadas: responsabilidade única, aberto/fechado, substituição de Liskov, segregação de interfaces e inversão de dependência",
+      "questions": [
+        {
+          "question": "Como você explicaria SOLID em uma entrevista Java Backend?",
+          "answer": "SOLID reúne cinco princípios para reduzir acoplamento e tornar mudanças localizadas: responsabilidade única, aberto/fechado, substituição de Liskov, segregação de interfaces e inversão de dependência. Em Spring, aplico principalmente interfaces pequenas e dependências apontadas para abstrações. Não é uma regra para criar classes em excesso: a estrutura deve acompanhar a complexidade real."
+        },
+        {
+          "question": "Quando usar ou evitar SOLID?",
+          "answer": "Use SOLID quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n42",
+        "n43"
+      ],
+      "tags": [
+        "Arquitetura",
+        "Java"
+      ]
+    },
+    {
+      "id": "n42",
+      "label": "DDD",
+      "category": "Arquitetura",
+      "level": "avançado",
+      "summary": "Domain-Driven Design organiza o modelo em torno do domínio e de sua linguagem ubíqua",
+      "questions": [
+        {
+          "question": "Como você explicaria DDD em uma entrevista Java Backend?",
+          "answer": "Domain-Driven Design organiza o modelo em torno do domínio e de sua linguagem ubíqua. Bounded Contexts delimitam modelos e responsabilidades; agregados protegem invariantes. DDD é útil em domínios complexos, mas não precisa ser aplicado integralmente em CRUD simples."
+        },
+        {
+          "question": "Quando usar ou evitar DDD?",
+          "answer": "Use DDD quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n41",
+        "n43"
+      ],
+      "tags": [
+        "Arquitetura",
+        "Java"
+      ]
+    },
+    {
+      "id": "n43",
+      "label": "Arquitetura Hexagonal",
+      "category": "Arquitetura",
+      "level": "fundamentos",
+      "summary": "Arquitetura hexagonal coloca o domínio no centro e define portas para interações; adaptadores conectam banco, mensageria e APIs",
+      "questions": [
+        {
+          "question": "Como você explicaria Arquitetura Hexagonal em uma entrevista Java Backend?",
+          "answer": "Arquitetura hexagonal coloca o domínio no centro e define portas para interações; adaptadores conectam banco, mensageria e APIs. A direção das dependências aponta para dentro. Facilita testes e troca de infraestrutura, mas abstrações devem refletir necessidades reais."
+        },
+        {
+          "question": "Quando usar ou evitar Arquitetura Hexagonal?",
+          "answer": "Use Arquitetura Hexagonal quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n41",
+        "n42"
+      ],
+      "tags": [
+        "Arquitetura",
+        "Java"
+      ]
+    },
+    {
+      "id": "n44",
+      "label": "Clean Architecture",
+      "category": "Arquitetura",
+      "level": "intermediário",
+      "summary": "Clean Architecture separa regras de negócio de detalhes externos em camadas com dependências direcionadas para o núcleo",
+      "questions": [
+        {
+          "question": "Como você explicaria Clean Architecture em uma entrevista Java Backend?",
+          "answer": "Clean Architecture separa regras de negócio de detalhes externos em camadas com dependências direcionadas para o núcleo. Casos de uso coordenam regras e adaptadores implementam interfaces. O objetivo é proteger políticas de negócio, não criar camadas cerimoniais."
+        },
+        {
+          "question": "Quando usar ou evitar Clean Architecture?",
+          "answer": "Use Clean Architecture quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n41",
+        "n42"
+      ],
+      "tags": [
+        "Arquitetura",
+        "Java"
+      ]
+    },
+    {
+      "id": "n45",
+      "label": "Design Patterns",
+      "category": "Arquitetura",
+      "level": "avançado",
+      "summary": "Design patterns são soluções recorrentes para problemas de design, como Strategy, Factory, Adapter e Observer",
+      "questions": [
+        {
+          "question": "Como você explicaria Design Patterns em uma entrevista Java Backend?",
+          "answer": "Design patterns são soluções recorrentes para problemas de design, como Strategy, Factory, Adapter e Observer. Devem ser aplicados quando clarificam variação ou colaboração. Um padrão sem necessidade adiciona indirection e pode piorar a legibilidade."
+        },
+        {
+          "question": "Quando usar ou evitar Design Patterns?",
+          "answer": "Use Design Patterns quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n41",
+        "n42"
+      ],
+      "tags": [
+        "Arquitetura",
+        "Java"
+      ]
+    },
+    {
+      "id": "n46",
+      "label": "Microsserviços",
+      "category": "Arquitetura",
+      "level": "fundamentos",
+      "summary": "Microsserviços organizam capacidades de negócio em serviços que podem evoluir e ser implantados independentemente",
+      "questions": [
+        {
+          "question": "Como você explicaria Microsserviços em uma entrevista Java Backend?",
+          "answer": "Microsserviços organizam capacidades de negócio em serviços que podem evoluir e ser implantados independentemente. A autonomia reduz coordenação de release, mas introduz comunicação de rede, observabilidade distribuída, consistência eventual e maior custo operacional. Limites de serviço devem refletir coesão do domínio, não apenas divisão técnica."
+        },
+        {
+          "question": "Quando usar ou evitar Microsserviços?",
+          "answer": "Use Microsserviços quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n41",
+        "n42"
+      ],
+      "tags": [
+        "Arquitetura",
+        "Java"
+      ]
+    },
+    {
+      "id": "n47",
+      "label": "SQL",
+      "category": "Dados",
+      "level": "intermediário",
+      "summary": "SQL é a linguagem declarativa usada para consultar e manipular dados relacionais",
+      "questions": [
+        {
+          "question": "Como você explicaria SQL em uma entrevista Java Backend?",
+          "answer": "SQL é a linguagem declarativa usada para consultar e manipular dados relacionais. Consultas eficientes dependem de filtros, joins, índices, cardinalidade e plano de execução. Evite SELECT desnecessário e valide o comportamento com dados representativos."
+        },
+        {
+          "question": "Quando usar ou evitar SQL?",
+          "answer": "Use SQL quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n48",
+        "n49"
+      ],
+      "tags": [
+        "Dados",
+        "Java"
+      ]
+    },
+    {
+      "id": "n48",
+      "label": "Índices",
+      "category": "Dados",
+      "level": "avançado",
+      "summary": "Índices aceleram buscas e ordenações ao custo de espaço e trabalho adicional em escritas",
+      "questions": [
+        {
+          "question": "Como você explicaria Índices em uma entrevista Java Backend?",
+          "answer": "Índices aceleram buscas e ordenações ao custo de espaço e trabalho adicional em escritas. Índices compostos devem considerar ordem das colunas e padrões de consulta. EXPLAIN ajuda a verificar se o otimizador escolhe o índice esperado."
+        },
+        {
+          "question": "Quando usar ou evitar Índices?",
+          "answer": "Use Índices quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n47",
+        "n49"
+      ],
+      "tags": [
+        "Dados",
+        "Java"
+      ]
+    },
+    {
+      "id": "n49",
+      "label": "Transações ACID",
+      "category": "Dados",
+      "level": "fundamentos",
+      "summary": "ACID reúne atomicidade, consistência, isolamento e durabilidade",
+      "questions": [
+        {
+          "question": "Como você explicaria Transações ACID em uma entrevista Java Backend?",
+          "answer": "ACID reúne atomicidade, consistência, isolamento e durabilidade. Uma transação bem delimitada mantém invariantes mesmo diante de falhas. Em sistemas distribuídos, ACID local não resolve sozinho consistência entre serviços; padrões como saga e outbox tratam essa fronteira."
+        },
+        {
+          "question": "Quando usar ou evitar Transações ACID?",
+          "answer": "Use Transações ACID quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n47",
+        "n48"
+      ],
+      "tags": [
+        "Dados",
+        "Java"
+      ]
+    },
+    {
+      "id": "n50",
+      "label": "Isolamento",
+      "category": "Dados",
+      "level": "intermediário",
+      "summary": "Níveis de isolamento controlam anomalias de leituras concorrentes, como dirty reads, non-repeatable reads e phantom reads",
+      "questions": [
+        {
+          "question": "Como você explicaria Isolamento em uma entrevista Java Backend?",
+          "answer": "Níveis de isolamento controlam anomalias de leituras concorrentes, como dirty reads, non-repeatable reads e phantom reads. O comportamento exato depende do banco e de sua implementação MVCC. Escolha o nível conforme invariantes e teste cenários concorrentes."
+        },
+        {
+          "question": "Quando usar ou evitar Isolamento?",
+          "answer": "Use Isolamento quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n47",
+        "n48"
+      ],
+      "tags": [
+        "Dados",
+        "Java"
+      ]
+    },
+    {
+      "id": "n51",
+      "label": "JPA e Hibernate",
+      "category": "Dados",
+      "level": "avançado",
+      "summary": "Jakarta Persistence define o mapeamento objeto-relacional e operações de persistência",
+      "questions": [
+        {
+          "question": "Como você explicaria JPA e Hibernate em uma entrevista Java Backend?",
+          "answer": "Jakarta Persistence define o mapeamento objeto-relacional e operações de persistência. Entidades representam estado persistido e o contexto de persistência gerencia identidade e dirty checking. É importante compreender lazy loading, cascades, transações e limites entre entidades e DTOs."
+        },
+        {
+          "question": "Quando usar ou evitar JPA e Hibernate?",
+          "answer": "Use JPA e Hibernate quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n47",
+        "n48"
+      ],
+      "tags": [
+        "Dados",
+        "Java"
+      ]
+    },
+    {
+      "id": "n52",
+      "label": "N+1 Queries",
+      "category": "Dados",
+      "level": "fundamentos",
+      "summary": "N+1 ocorre quando uma consulta inicial é seguida por consultas adicionais para cada registro relacionado",
+      "questions": [
+        {
+          "question": "Como você explicaria N+1 Queries em uma entrevista Java Backend?",
+          "answer": "N+1 ocorre quando uma consulta inicial é seguida por consultas adicionais para cada registro relacionado. Pode ser mitigado com fetch join, entity graphs, batch fetching ou projeções. A solução deve evitar carregar dados excessivos e preservar paginação."
+        },
+        {
+          "question": "Quando usar ou evitar N+1 Queries?",
+          "answer": "Use N+1 Queries quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n47",
+        "n48"
+      ],
+      "tags": [
+        "Dados",
+        "Java"
+      ]
+    },
+    {
+      "id": "n53",
+      "label": "Optimistic Locking",
+      "category": "Dados",
+      "level": "intermediário",
+      "summary": "Optimistic locking detecta atualizações concorrentes usando uma versão, frequentemente com @Version no JPA",
+      "questions": [
+        {
+          "question": "Como você explicaria Optimistic Locking em uma entrevista Java Backend?",
+          "answer": "Optimistic locking detecta atualizações concorrentes usando uma versão, frequentemente com @Version no JPA. A gravação falha se a versão mudou desde a leitura, permitindo tratar conflito e repetir ou solicitar nova tentativa. Funciona bem quando conflitos são relativamente raros."
+        },
+        {
+          "question": "Quando usar ou evitar Optimistic Locking?",
+          "answer": "Use Optimistic Locking quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n47",
+        "n48"
+      ],
+      "tags": [
+        "Dados",
+        "Java"
+      ]
+    },
+    {
+      "id": "n54",
+      "label": "Kafka",
+      "category": "Distribuídos",
+      "level": "avançado",
+      "summary": "Apache Kafka é uma plataforma distribuída de eventos organizada em tópicos e partições",
+      "questions": [
+        {
+          "question": "Como você explicaria Kafka em uma entrevista Java Backend?",
+          "answer": "Apache Kafka é uma plataforma distribuída de eventos organizada em tópicos e partições. A ordem é garantida dentro de uma partição, e o paralelismo de consumidores depende da quantidade de partições. A semântica de entrega, commits, retries e idempotência deve ser desenhada para o caso de uso."
+        },
+        {
+          "question": "Quando usar ou evitar Kafka?",
+          "answer": "Use Kafka quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n55",
+        "n56"
+      ],
+      "tags": [
+        "Distribuídos",
+        "Java"
+      ]
+    },
+    {
+      "id": "n55",
+      "label": "Consistência Eventual",
+      "category": "Distribuídos",
+      "level": "fundamentos",
+      "summary": "Consistência eventual permite que réplicas ou serviços convirjam após um período, sem garantir leitura imediata do último write",
+      "questions": [
+        {
+          "question": "Como você explicaria Consistência Eventual em uma entrevista Java Backend?",
+          "answer": "Consistência eventual permite que réplicas ou serviços convirjam após um período, sem garantir leitura imediata do último write. É útil para desacoplar processos, mas exige UX e regras que tolerem estados transitórios, reconciliação e observabilidade de atrasos."
+        },
+        {
+          "question": "Quando usar ou evitar Consistência Eventual?",
+          "answer": "Use Consistência Eventual quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n54",
+        "n56"
+      ],
+      "tags": [
+        "Distribuídos",
+        "Java"
+      ]
+    },
+    {
+      "id": "n56",
+      "label": "Saga",
+      "category": "Distribuídos",
+      "level": "intermediário",
+      "summary": "Saga coordena uma transação de negócio distribuída como uma sequência de transações locais, com ações compensatórias para lidar com falhas",
+      "questions": [
+        {
+          "question": "Como você explicaria Saga em uma entrevista Java Backend?",
+          "answer": "Saga coordena uma transação de negócio distribuída como uma sequência de transações locais, com ações compensatórias para lidar com falhas. Pode ser coreografada por eventos ou orquestrada por um coordenador. Compensação não é rollback automático: é uma nova ação de negócio e precisa ser idempotente."
+        },
+        {
+          "question": "Quando usar ou evitar Saga?",
+          "answer": "Use Saga quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n54",
+        "n55"
+      ],
+      "tags": [
+        "Distribuídos",
+        "Java"
+      ]
+    },
+    {
+      "id": "n57",
+      "label": "Transactional Outbox",
+      "category": "Distribuídos",
+      "level": "avançado",
+      "summary": "Transactional Outbox grava a mudança de negócio e o evento a publicar na mesma transação local",
+      "questions": [
+        {
+          "question": "Como você explicaria Transactional Outbox em uma entrevista Java Backend?",
+          "answer": "Transactional Outbox grava a mudança de negócio e o evento a publicar na mesma transação local. Um processo relay lê a outbox e publica no broker, reduzindo a janela de inconsistência entre banco e mensageria. Consumidores devem ser idempotentes e a tabela precisa de política de retenção e monitoramento."
+        },
+        {
+          "question": "Quando usar ou evitar Transactional Outbox?",
+          "answer": "Use Transactional Outbox quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n54",
+        "n55"
+      ],
+      "tags": [
+        "Distribuídos",
+        "Java"
+      ]
+    },
+    {
+      "id": "n58",
+      "label": "Mensageria",
+      "category": "Distribuídos",
+      "level": "fundamentos",
+      "summary": "Mensageria desacopla produtores e consumidores por meio de brokers ou filas",
+      "questions": [
+        {
+          "question": "Como você explicaria Mensageria em uma entrevista Java Backend?",
+          "answer": "Mensageria desacopla produtores e consumidores por meio de brokers ou filas. Decisões importantes incluem entrega, ordenação, durabilidade, retries, DLQ, backpressure e idempotência. A escolha do broker deve acompanhar padrões de consumo e operação."
+        },
+        {
+          "question": "Quando usar ou evitar Mensageria?",
+          "answer": "Use Mensageria quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n54",
+        "n55"
+      ],
+      "tags": [
+        "Distribuídos",
+        "Java"
+      ]
+    },
+    {
+      "id": "n59",
+      "label": "CQRS",
+      "category": "Distribuídos",
+      "level": "intermediário",
+      "summary": "CQRS separa modelos de escrita e leitura para otimizar responsabilidades diferentes",
+      "questions": [
+        {
+          "question": "Como você explicaria CQRS em uma entrevista Java Backend?",
+          "answer": "CQRS separa modelos de escrita e leitura para otimizar responsabilidades diferentes. Pode usar projeções assíncronas e modelos especializados, mas aumenta consistência eventual e complexidade operacional. Não é necessário para sistemas simples com modelo único suficiente."
+        },
+        {
+          "question": "Quando usar ou evitar CQRS?",
+          "answer": "Use CQRS quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n54",
+        "n55"
+      ],
+      "tags": [
+        "Distribuídos",
+        "Java"
+      ]
+    },
+    {
+      "id": "n60",
+      "label": "Circuit Breaker",
+      "category": "Resiliência",
+      "level": "avançado",
+      "summary": "Circuit breaker interrompe temporariamente chamadas a uma dependência que apresenta falhas, evitando saturação em cascata",
+      "questions": [
+        {
+          "question": "Como você explicaria Circuit Breaker em uma entrevista Java Backend?",
+          "answer": "Circuit breaker interrompe temporariamente chamadas a uma dependência que apresenta falhas, evitando saturação em cascata. Opera tipicamente em estados closed, open e half-open. Thresholds, janela de medição e tempo de espera devem refletir o comportamento real do serviço."
+        },
+        {
+          "question": "Quando usar ou evitar Circuit Breaker?",
+          "answer": "Use Circuit Breaker quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n61",
+        "n62"
+      ],
+      "tags": [
+        "Resiliência",
+        "Java"
+      ]
+    },
+    {
+      "id": "n61",
+      "label": "Retry",
+      "category": "Resiliência",
+      "level": "fundamentos",
+      "summary": "Retry repete uma operação após falha transitória",
+      "questions": [
+        {
+          "question": "Como você explicaria Retry em uma entrevista Java Backend?",
+          "answer": "Retry repete uma operação após falha transitória. Deve ter limite, backoff e jitter, além de distinguir falhas recuperáveis de permanentes. Repetir operações não idempotentes pode duplicar efeitos e retries em cascata agravam indisponibilidade."
+        },
+        {
+          "question": "Quando usar ou evitar Retry?",
+          "answer": "Use Retry quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n60",
+        "n62"
+      ],
+      "tags": [
+        "Resiliência",
+        "Java"
+      ]
+    },
+    {
+      "id": "n62",
+      "label": "Timeout",
+      "category": "Resiliência",
+      "level": "intermediário",
+      "summary": "Timeout limita quanto tempo uma chamada pode consumir antes de ser interrompida ou considerada falha",
+      "questions": [
+        {
+          "question": "Como você explicaria Timeout em uma entrevista Java Backend?",
+          "answer": "Timeout limita quanto tempo uma chamada pode consumir antes de ser interrompida ou considerada falha. Deve existir em cada fronteira remota e respeitar o orçamento de latência ponta a ponta. Timeout no cliente não garante que o servidor interrompeu o processamento."
+        },
+        {
+          "question": "Quando usar ou evitar Timeout?",
+          "answer": "Use Timeout quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n60",
+        "n61"
+      ],
+      "tags": [
+        "Resiliência",
+        "Java"
+      ]
+    },
+    {
+      "id": "n63",
+      "label": "Bulkhead",
+      "category": "Resiliência",
+      "level": "avançado",
+      "summary": "Bulkhead isola recursos para que a saturação de uma dependência não comprometa o serviço inteiro",
+      "questions": [
+        {
+          "question": "Como você explicaria Bulkhead em uma entrevista Java Backend?",
+          "answer": "Bulkhead isola recursos para que a saturação de uma dependência não comprometa o serviço inteiro. Pode separar pools, filas ou limites de concorrência por integração. O isolamento precisa refletir capacidades reais e ser acompanhado por métricas."
+        },
+        {
+          "question": "Quando usar ou evitar Bulkhead?",
+          "answer": "Use Bulkhead quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n60",
+        "n61"
+      ],
+      "tags": [
+        "Resiliência",
+        "Java"
+      ]
+    },
+    {
+      "id": "n64",
+      "label": "Rate Limiting",
+      "category": "Resiliência",
+      "level": "fundamentos",
+      "summary": "Rate limiting limita a taxa de chamadas por usuário, cliente ou recurso para proteger capacidade e aplicar políticas de uso",
+      "questions": [
+        {
+          "question": "Como você explicaria Rate Limiting em uma entrevista Java Backend?",
+          "answer": "Rate limiting limita a taxa de chamadas por usuário, cliente ou recurso para proteger capacidade e aplicar políticas de uso. Algoritmos incluem token bucket e leaky bucket. Distribuição, burst, respostas 429 e identificação do consumidor fazem parte do desenho."
+        },
+        {
+          "question": "Quando usar ou evitar Rate Limiting?",
+          "answer": "Use Rate Limiting quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n60",
+        "n61"
+      ],
+      "tags": [
+        "Resiliência",
+        "Java"
+      ]
+    },
+    {
+      "id": "n65",
+      "label": "JUnit 5",
+      "category": "Qualidade",
+      "level": "intermediário",
+      "summary": "JUnit 5 oferece modelo de testes com Jupiter, anotações, assertions, extensões e testes parametrizados",
+      "questions": [
+        {
+          "question": "Como você explicaria JUnit 5 em uma entrevista Java Backend?",
+          "answer": "JUnit 5 oferece modelo de testes com Jupiter, anotações, assertions, extensões e testes parametrizados. Organize casos pelo comportamento esperado e cubra caminhos relevantes, bordas e falhas. Evite testes frágeis que validam detalhes internos sem valor."
+        },
+        {
+          "question": "Quando usar ou evitar JUnit 5?",
+          "answer": "Use JUnit 5 quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": "@Test\nvoid somaValoresDoPedido() {\n    var pedido = new Pedido(List.of(\n        new Item(new BigDecimal(\"10.00\")),\n        new Item(new BigDecimal(\"5.00\"))\n    ));\n\n    assertEquals(new BigDecimal(\"15.00\"), pedido.total());\n}",
+      "relatedIds": [
+        "n66",
+        "n67"
+      ],
+      "tags": [
+        "Qualidade",
+        "Java"
+      ]
+    },
+    {
+      "id": "n66",
+      "label": "Mockito",
+      "category": "Qualidade",
+      "level": "avançado",
+      "summary": "Mockito cria mocks, stubs e spies para isolar colaboradores em testes",
+      "questions": [
+        {
+          "question": "Como você explicaria Mockito em uma entrevista Java Backend?",
+          "answer": "Mockito cria mocks, stubs e spies para isolar colaboradores em testes. Use quando a interação é parte do contrato; excesso de mocks torna o teste acoplado à implementação. Prefira testar resultados e comportamentos observáveis."
+        },
+        {
+          "question": "Quando usar ou evitar Mockito?",
+          "answer": "Use Mockito quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n65",
+        "n67"
+      ],
+      "tags": [
+        "Qualidade",
+        "Java"
+      ]
+    },
+    {
+      "id": "n67",
+      "label": "Testcontainers",
+      "category": "Qualidade",
+      "level": "fundamentos",
+      "summary": "Testcontainers inicia dependências reais em containers para testes automatizados, como PostgreSQL ou Kafka",
+      "questions": [
+        {
+          "question": "Como você explicaria Testcontainers em uma entrevista Java Backend?",
+          "answer": "Testcontainers inicia dependências reais em containers para testes automatizados, como PostgreSQL ou Kafka. Ajuda a validar SQL, migrations e integração de verdade. É mais lento que mocks, então reserve para fronteiras onde fidelidade importa."
+        },
+        {
+          "question": "Quando usar ou evitar Testcontainers?",
+          "answer": "Use Testcontainers quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n65",
+        "n66"
+      ],
+      "tags": [
+        "Qualidade",
+        "Java"
+      ]
+    },
+    {
+      "id": "n68",
+      "label": "Testes de Integração",
+      "category": "Qualidade",
+      "level": "intermediário",
+      "summary": "Testes de integração verificam colaboração entre componentes e infraestrutura, como controller, banco, broker e serialização",
+      "questions": [
+        {
+          "question": "Como você explicaria Testes de Integração em uma entrevista Java Backend?",
+          "answer": "Testes de integração verificam colaboração entre componentes e infraestrutura, como controller, banco, broker e serialização. Devem cobrir contratos e configurações relevantes com dados isolados e limpeza confiável. Não substituem testes unitários rápidos."
+        },
+        {
+          "question": "Quando usar ou evitar Testes de Integração?",
+          "answer": "Use Testes de Integração quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n65",
+        "n66"
+      ],
+      "tags": [
+        "Qualidade",
+        "Java"
+      ]
+    },
+    {
+      "id": "n69",
+      "label": "TDD",
+      "category": "Qualidade",
+      "level": "avançado",
+      "summary": "TDD é um ciclo de escrever um teste que falha, implementar o mínimo para passar e refatorar",
+      "questions": [
+        {
+          "question": "Como você explicaria TDD em uma entrevista Java Backend?",
+          "answer": "TDD é um ciclo de escrever um teste que falha, implementar o mínimo para passar e refatorar. Ajuda a explicitar comportamento e manter feedback rápido. Não garante bom design automaticamente; testes devem ser legíveis e representar requisitos reais."
+        },
+        {
+          "question": "Quando usar ou evitar TDD?",
+          "answer": "Use TDD quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n65",
+        "n66"
+      ],
+      "tags": [
+        "Qualidade",
+        "Java"
+      ]
+    },
+    {
+      "id": "n70",
+      "label": "Docker",
+      "category": "Cloud e DevOps",
+      "level": "fundamentos",
+      "summary": "Docker empacota aplicações e dependências em imagens executáveis de forma consistente",
+      "questions": [
+        {
+          "question": "Como você explicaria Docker em uma entrevista Java Backend?",
+          "answer": "Docker empacota aplicações e dependências em imagens executáveis de forma consistente. Uma imagem de produção deve ser mínima, reproduzível, sem segredos e preferencialmente executada como usuário não privilegiado. Multi-stage builds reduzem tamanho e exposição de ferramentas de build."
+        },
+        {
+          "question": "Quando usar ou evitar Docker?",
+          "answer": "Use Docker quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n71",
+        "n72"
+      ],
+      "tags": [
+        "Cloud e DevOps",
+        "Java"
+      ]
+    },
+    {
+      "id": "n71",
+      "label": "Kubernetes",
+      "category": "Cloud e DevOps",
+      "level": "intermediário",
+      "summary": "Kubernetes orquestra workloads em containers por meio de objetos declarativos",
+      "questions": [
+        {
+          "question": "Como você explicaria Kubernetes em uma entrevista Java Backend?",
+          "answer": "Kubernetes orquestra workloads em containers por meio de objetos declarativos. Deployments, Services, ConfigMaps, Secrets, probes e recursos definem execução e disponibilidade. Readiness e liveness têm propósitos diferentes; requests e limits afetam scheduling e estabilidade."
+        },
+        {
+          "question": "Quando usar ou evitar Kubernetes?",
+          "answer": "Use Kubernetes quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n70",
+        "n72"
+      ],
+      "tags": [
+        "Cloud e DevOps",
+        "Java"
+      ]
+    },
+    {
+      "id": "n72",
+      "label": "AWS",
+      "category": "Cloud e DevOps",
+      "level": "avançado",
+      "summary": "AWS oferece serviços gerenciados de computação, rede, armazenamento, dados e mensageria",
+      "questions": [
+        {
+          "question": "Como você explicaria AWS em uma entrevista Java Backend?",
+          "answer": "AWS oferece serviços gerenciados de computação, rede, armazenamento, dados e mensageria. A arquitetura deve considerar responsabilidade compartilhada, IAM de menor privilégio, resiliência multi-AZ, custo, observabilidade e requisitos de segurança."
+        },
+        {
+          "question": "Quando usar ou evitar AWS?",
+          "answer": "Use AWS quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n70",
+        "n71"
+      ],
+      "tags": [
+        "Cloud e DevOps",
+        "Java"
+      ]
+    },
+    {
+      "id": "n73",
+      "label": "CI/CD",
+      "category": "Cloud e DevOps",
+      "level": "fundamentos",
+      "summary": "CI automatiza integração e validação de mudanças; CD automatiza entrega ou implantação",
+      "questions": [
+        {
+          "question": "Como você explicaria CI/CD em uma entrevista Java Backend?",
+          "answer": "CI automatiza integração e validação de mudanças; CD automatiza entrega ou implantação. Pipelines confiáveis executam build, testes, análise estática, verificações de segurança e promoção controlada. Segredos e permissões devem ser mínimos e ambientes protegidos."
+        },
+        {
+          "question": "Quando usar ou evitar CI/CD?",
+          "answer": "Use CI/CD quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n70",
+        "n71"
+      ],
+      "tags": [
+        "Cloud e DevOps",
+        "Java"
+      ]
+    },
+    {
+      "id": "n74",
+      "label": "Observabilidade",
+      "category": "Cloud e DevOps",
+      "level": "intermediário",
+      "summary": "Observabilidade combina métricas, logs e traces para entender o comportamento interno a partir dos sinais externos",
+      "questions": [
+        {
+          "question": "Como você explicaria Observabilidade em uma entrevista Java Backend?",
+          "answer": "Observabilidade combina métricas, logs e traces para entender o comportamento interno a partir dos sinais externos. Instrumentação útil conecta uma requisição entre serviços, preserva contexto e evita dados sensíveis. Alertas devem representar sintomas relevantes ao usuário."
+        },
+        {
+          "question": "Quando usar ou evitar Observabilidade?",
+          "answer": "Use Observabilidade quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n70",
+        "n71"
+      ],
+      "tags": [
+        "Cloud e DevOps",
+        "Java"
+      ]
+    },
+    {
+      "id": "n75",
+      "label": "OAuth 2.0",
+      "category": "Segurança",
+      "level": "avançado",
+      "summary": "OAuth 2.0 é um framework de autorização delegada",
+      "questions": [
+        {
+          "question": "Como você explicaria OAuth 2.0 em uma entrevista Java Backend?",
+          "answer": "OAuth 2.0 é um framework de autorização delegada. Define papéis e fluxos para conceder acesso limitado a recursos; não é, por si só, um protocolo de autenticação. Para identidade, OpenID Connect adiciona uma camada sobre OAuth 2.0."
+        },
+        {
+          "question": "Quando usar ou evitar OAuth 2.0?",
+          "answer": "Use OAuth 2.0 quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n76",
+        "n77"
+      ],
+      "tags": [
+        "Segurança",
+        "Java"
+      ]
+    },
+    {
+      "id": "n76",
+      "label": "JWT",
+      "category": "Segurança",
+      "level": "fundamentos",
+      "summary": "JWT é um formato compacto de claims que pode ser assinado e, em alguns casos, criptografado",
+      "questions": [
+        {
+          "question": "Como você explicaria JWT em uma entrevista Java Backend?",
+          "answer": "JWT é um formato compacto de claims que pode ser assinado e, em alguns casos, criptografado. Um token assinado não é necessariamente secreto. Valido assinatura, issuer, audience, expiração e algoritmo permitido; não armazeno dados sensíveis nas claims."
+        },
+        {
+          "question": "Quando usar ou evitar JWT?",
+          "answer": "Use JWT quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n75",
+        "n77"
+      ],
+      "tags": [
+        "Segurança",
+        "Java"
+      ]
+    },
+    {
+      "id": "n77",
+      "label": "OWASP Top 10",
+      "category": "Segurança",
+      "level": "intermediário",
+      "summary": "OWASP Top 10 é um documento de conscientização sobre categorias importantes de riscos em aplicações web",
+      "questions": [
+        {
+          "question": "Como você explicaria OWASP Top 10 em uma entrevista Java Backend?",
+          "answer": "OWASP Top 10 é um documento de conscientização sobre categorias importantes de riscos em aplicações web. Serve como referência para priorização, não como checklist completo de segurança. Controles devem ser contextualizados com threat modeling, testes e requisitos do sistema."
+        },
+        {
+          "question": "Quando usar ou evitar OWASP Top 10?",
+          "answer": "Use OWASP Top 10 quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n75",
+        "n76"
+      ],
+      "tags": [
+        "Segurança",
+        "Java"
+      ]
+    },
+    {
+      "id": "n78",
+      "label": "TLS",
+      "category": "Segurança",
+      "level": "avançado",
+      "summary": "TLS protege comunicação em trânsito por meio de criptografia, integridade e autenticação do servidor, normalmente com certificados",
+      "questions": [
+        {
+          "question": "Como você explicaria TLS em uma entrevista Java Backend?",
+          "answer": "TLS protege comunicação em trânsito por meio de criptografia, integridade e autenticação do servidor, normalmente com certificados. Configuração segura inclui versões modernas, validação de certificados e gestão de chaves; não se deve desabilitar validação para contornar erros."
+        },
+        {
+          "question": "Quando usar ou evitar TLS?",
+          "answer": "Use TLS quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n75",
+        "n76"
+      ],
+      "tags": [
+        "Segurança",
+        "Java"
+      ]
+    },
+    {
+      "id": "n79",
+      "label": "Cache",
+      "category": "System Design",
+      "level": "fundamentos",
+      "summary": "Cache armazena temporariamente dados para reduzir latência ou carga sobre a origem",
+      "questions": [
+        {
+          "question": "Como você explicaria Cache em uma entrevista Java Backend?",
+          "answer": "Cache armazena temporariamente dados para reduzir latência ou carga sobre a origem. A decisão envolve TTL, invalidação, consistência, tamanho e comportamento em falhas. Estratégias como cache-aside são simples, mas exigem atenção a stampede e dados obsoletos."
+        },
+        {
+          "question": "Quando usar ou evitar Cache?",
+          "answer": "Use Cache quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n80",
+        "n81"
+      ],
+      "tags": [
+        "System Design",
+        "Java"
+      ]
+    },
+    {
+      "id": "n80",
+      "label": "Escalabilidade Horizontal",
+      "category": "System Design",
+      "level": "intermediário",
+      "summary": "Escalabilidade horizontal aumenta capacidade adicionando instâncias",
+      "questions": [
+        {
+          "question": "Como você explicaria Escalabilidade Horizontal em uma entrevista Java Backend?",
+          "answer": "Escalabilidade horizontal aumenta capacidade adicionando instâncias. Requer statelessness ou estado externo, balanceamento, observabilidade e dependências capazes de acompanhar a carga. Gargalos em banco ou filas podem impedir ganho linear."
+        },
+        {
+          "question": "Quando usar ou evitar Escalabilidade Horizontal?",
+          "answer": "Use Escalabilidade Horizontal quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n79",
+        "n81"
+      ],
+      "tags": [
+        "System Design",
+        "Java"
+      ]
+    },
+    {
+      "id": "n81",
+      "label": "Load Balancing",
+      "category": "System Design",
+      "level": "avançado",
+      "summary": "Load balancing distribui requisições entre instâncias saudáveis",
+      "questions": [
+        {
+          "question": "Como você explicaria Load Balancing em uma entrevista Java Backend?",
+          "answer": "Load balancing distribui requisições entre instâncias saudáveis. Algoritmos incluem round-robin, least connections e estratégias ponderadas. Health checks, afinidade, drenagem e comportamento diante de falhas influenciam disponibilidade."
+        },
+        {
+          "question": "Quando usar ou evitar Load Balancing?",
+          "answer": "Use Load Balancing quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n79",
+        "n80"
+      ],
+      "tags": [
+        "System Design",
+        "Java"
+      ]
+    },
+    {
+      "id": "n82",
+      "label": "CAP Theorem",
+      "category": "System Design",
+      "level": "fundamentos",
+      "summary": "O teorema CAP descreve o trade-off entre consistência forte, disponibilidade e tolerância a partições em sistemas distribuídos durante uma partição de rede",
+      "questions": [
+        {
+          "question": "Como você explicaria CAP Theorem em uma entrevista Java Backend?",
+          "answer": "O teorema CAP descreve o trade-off entre consistência forte, disponibilidade e tolerância a partições em sistemas distribuídos durante uma partição de rede. Não significa escolher permanentemente apenas duas propriedades; a decisão depende do comportamento desejado quando a partição ocorre."
+        },
+        {
+          "question": "Quando usar ou evitar CAP Theorem?",
+          "answer": "Use CAP Theorem quando ele resolver um problema concreto e os benefícios justificarem o custo operacional e cognitivo. Considere alternativas mais simples quando o domínio, volume ou requisitos não exigirem essa abordagem. Na decisão, compare complexidade, manutenção, desempenho, confiabilidade e capacidade da equipe; valide a hipótese com um caso representativo."
+        }
+      ],
+      "example": null,
+      "relatedIds": [
+        "n79",
+        "n80"
+      ],
+      "tags": [
+        "System Design",
+        "Java"
+      ]
+    }
+  ]
+}

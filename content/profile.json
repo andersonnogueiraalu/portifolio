@@ -1,0 +1,55 @@
+{
+  "name": "Anderson Freitas",
+  "role": "Desenvolvedor Backend Sênior",
+  "headline": "Java • Kotlin • Spring Boot • Microsserviços • Modernização de legados",
+  "summary": "Engenheiro backend com atuação em sistemas distribuídos, plataformas bancárias e modernização de fluxos legados. Combino engenharia de software, análise de contratos, qualidade e desenvolvimento orientado a especificações.",
+  "linkedin": "https://linkedin.com/in/anderson-freitas21",
+  "github": "https://github.com/andersonnogueiraalu",
+  "email": "andersonfreitas21@gmail.com",
+  "phonePublic": false,
+  "education": [
+    {
+      "title": "MBA em Engenharia de Software",
+      "institution": "USP/ESALQ",
+      "period": "mai/2025 a jun/2027",
+      "status": "em andamento"
+    },
+    {
+      "title": "Análise e Desenvolvimento de Sistemas",
+      "institution": "UNIFOR",
+      "completed": "jun/2024"
+    }
+  ],
+  "experience": [
+    {
+      "company": "CWI Software / instituição financeira de grande porte",
+      "period": "abr/2026 - atual",
+      "focus": "Modernização COBOL para Java, integração e coordenação técnica"
+    },
+    {
+      "company": "Zup Innovation / StackSpot EDP",
+      "period": "mar/2025 - mar/2026",
+      "focus": "Kotlin, Spring Boot, governança OPA e pipelines"
+    },
+    {
+      "company": "Zup Innovation / Núclea",
+      "period": "set/2023 - mar/2025",
+      "focus": "BaaS, APIs, PostgreSQL, Kafka e testes"
+    },
+    {
+      "company": "Invillia / PagBank",
+      "period": "set/2022 - jul/2023",
+      "focus": "WebFlux, GraphQL e sistemas distribuídos"
+    },
+    {
+      "company": "Invillia / iFood",
+      "period": "jan/2022 - set/2022",
+      "focus": "Migração para microsserviços e Kafka"
+    },
+    {
+      "company": "CPQD",
+      "period": "mai/2021 - jan/2022",
+      "focus": "APIs REST, Docker e Kubernetes"
+    }
+  ]
+}

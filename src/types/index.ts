@@ -1,0 +1,3 @@
+export type Question = { question: string; answer: string };
+export type Topic = { id:string; label:string; category:string; level:'fundamentos'|'intermediário'|'avançado'; summary:string; questions:Question[]; example:string|null; relatedIds:string[]; tags:string[] };
+export type Project = { id:string; title:string; status:string; challenge:string; contribution:string; result:string; technologies:string[]; publicSafe:boolean; publicationNote:string };

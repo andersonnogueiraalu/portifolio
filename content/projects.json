@@ -1,0 +1,133 @@
+[
+  {
+    "id": "project-1",
+    "title": "Modernização de simulação de crédito",
+    "status": "implementado parcialmente",
+    "challenge": "Análise de fluxo sistemas legados e evolução incremental para Java/Spring Boot.",
+    "contribution": "Refinamento de escopo, regras de negócio, contratos e testes, com gates para impedir integração prematura.",
+    "result": "Regras independentes implementadas e validadas; orquestração funcional completa ainda condicionada.",
+    "technologies": [
+      "Java",
+      "Spring Boot",
+      "JUnit 5",
+      "Mockito",
+      "SDD"
+    ],
+    "publicSafe": true,
+    "publicationNote": "Conteúdo anonimizado a partir do material de origem; publicação depende de aprovação do titular."
+  },
+  {
+    "id": "project-2",
+    "title": "Integração segura entre legado e orquestrador",
+    "status": "implementação e análise",
+    "challenge": "Modernização progressiva de consulta de ofertas sem regressão nos endpoints existentes.",
+    "contribution": "Desenho de Strategy, feature toggle, OpenFeign, fallback e isolamento do escopo.",
+    "result": "Abordagem de compatibilidade e risco documentada; deploy final não confirmado.",
+    "technologies": [
+      "Java",
+      "Spring Boot",
+      "OpenFeign",
+      "Strategy",
+      "Arquitetura Hexagonal"
+    ],
+    "publicSafe": true,
+    "publicationNote": "Conteúdo anonimizado a partir do material de origem; publicação depende de aprovação do titular."
+  },
+  {
+    "id": "project-3",
+    "title": "Engenharia reversa de elegibilidade de contas",
+    "status": "documentado/refinado",
+    "challenge": "Extração e revisão de regras de classificação de contas a partir de componentes sistemas legados.",
+    "contribution": "Análise cruzada de documentação, lacunas e critérios de aceite, separando fatos de hipóteses.",
+    "result": "História refinada com dependências e testes esperados; produção não confirmada.",
+    "technologies": [
+      "Java",
+      "REST",
+      "Engenharia reversa"
+    ],
+    "publicSafe": true,
+    "publicationNote": "Conteúdo anonimizado a partir do material de origem; publicação depende de aprovação do titular."
+  },
+  {
+    "id": "project-4",
+    "title": "Coordenação técnica de modernização bancária",
+    "status": "coordenação e documentação",
+    "challenge": "Planejamento da migração de fluxos de elegibilidade e ofertas de crédito.",
+    "contribution": "Refinamento, priorização de histórias, mapeamento de dependências, alinhamento entre squads e gates.",
+    "result": "Plano de implementação e critérios de prontidão estruturados.",
+    "technologies": [
+      "Java",
+      "Microsserviços",
+      "SDD"
+    ],
+    "publicSafe": true,
+    "publicationNote": "Conteúdo anonimizado a partir do material de origem; publicação depende de aprovação do titular."
+  },
+  {
+    "id": "project-5",
+    "title": "Harness de modernização assistida por IA",
+    "status": "proposto",
+    "challenge": "Arquitetura de agentes especializados para engenharia reversa e implementação supervisionada.",
+    "contribution": "Desenho de agentes Discovery, Specification, Implementation, Validation e Code Review, com gates.",
+    "result": "Proposta arquitetural e roadmap de MVP; não é produto implantado.",
+    "technologies": [
+      "GitHub Copilot",
+      "Java",
+      "Agentes",
+      "SDD"
+    ],
+    "publicSafe": true,
+    "publicationNote": "Conteúdo anonimizado a partir do material de origem; publicação depende de aprovação do titular."
+  },
+  {
+    "id": "project-6",
+    "title": "Gestão de vulnerabilidades em backend crítico",
+    "status": "analisado/planejado",
+    "challenge": "Mitigação de vulnerabilidades com mínimo risco de regressão.",
+    "contribution": "Análise de relatórios Mend, dependências transitivas e estratégia de patch upgrades.",
+    "result": "Plano técnico de atualizações mínimas; aplicação em produção não confirmada.",
+    "technologies": [
+      "Spring Boot",
+      "Maven",
+      "Mend",
+      "Segurança",
+      "Compatibilidade"
+    ],
+    "publicSafe": true,
+    "publicationNote": "Conteúdo anonimizado a partir do material de origem; publicação depende de aprovação do titular."
+  },
+  {
+    "id": "project-7",
+    "title": "Plataforma de desenvolvedores e governança",
+    "status": "declarado no currículo",
+    "challenge": "Evolução de serviços de plataforma para workspaces de engenharia.",
+    "contribution": "Kotlin/Spring Boot, políticas OPA, automação GitHub Actions e mensageria SQS.",
+    "result": "Currículo declara redução aproximada de 40% no ciclo de deploy; validar métrica.",
+    "technologies": [
+      "Kotlin",
+      "Spring Boot",
+      "OPA",
+      "AWS SQS",
+      "GitHub Actions"
+    ],
+    "publicSafe": true,
+    "publicationNote": "Conteúdo anonimizado a partir do material de origem; publicação depende de aprovação do titular."
+  },
+  {
+    "id": "project-8",
+    "title": "BaaS: performance e qualidade de APIs",
+    "status": "declarado no currículo",
+    "challenge": "APIs transacionais com baixa latência e confiabilidade.",
+    "contribution": "Otimização de queries JPA/PostgreSQL e ampliação de testes automatizados.",
+    "result": "Currículo declara ~30% de redução de latência e cobertura de 40% para >80%; validar métricas.",
+    "technologies": [
+      "Java",
+      "Spring Boot",
+      "PostgreSQL",
+      "Kafka",
+      "JUnit 5"
+    ],
+    "publicSafe": true,
+    "publicationNote": "Conteúdo anonimizado a partir do material de origem; publicação depende de aprovação do titular."
+  }
+]
