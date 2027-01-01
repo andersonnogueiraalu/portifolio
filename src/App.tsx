@@ -1,4 +1,4 @@
-import { Routes, Route, useLocation } from "react-router-dom";
+import { Routes, Route, useLocation, Link } from "react-router-dom";
 import { useEffect } from "react";
 import { Layout } from "./components/Layout";
 import About from "./pages/About";
@@ -14,9 +14,9 @@ function NotFound() {
         <br />
         <em>não existe.</em>
       </h1>
-      <a className="button primary" href="/">
+      <Link className="button primary" to="/">
         Voltar ao início
-      </a>
+      </Link>
     </div>
   );
 }
