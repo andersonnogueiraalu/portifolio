@@ -47,12 +47,16 @@ export default function Projects() {
           <button
             key={f}
             className={filter === f ? "filter active" : "filter"}
+            aria-pressed={filter === f}
             onClick={() => setFilter(f)}
           >
             {f}
           </button>
         ))}
       </div>
+      <p className="filter-count" aria-live="polite">
+        {items.length} {items.length === 1 ? "projeto encontrado" : "projetos encontrados"}
+      </p>
       <div className="project-grid">
         {items.map((p, i) => (
           <article className="project-card" key={p.id}>
@@ -72,7 +76,7 @@ export default function Projects() {
               <p>{p.contribution}</p>
             </div>
             <div className="project-detail">
-              <b>Resultado e limite</b>
+              <b>Resultado</b>
               <p>{p.result}</p>
             </div>
             <div className="tags">

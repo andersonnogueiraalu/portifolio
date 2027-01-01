@@ -41,6 +41,14 @@ export default function About() {
             >
               LinkedIn <ArrowUpRight size={16} />
             </a>
+            <a
+              className="button secondary"
+              href={`${import.meta.env.BASE_URL}Anderson_Freitas_CV_Backend_Senior_Atualizado_v2.pdf`}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Currículo em PDF <ArrowUpRight size={16} />
+            </a>
           </div>
           <div className="hero-foot">
             <span>
@@ -50,6 +58,7 @@ export default function About() {
         </div>
         <div
           className="hero-art"
+          aria-hidden="true"
           aria-label="Ilustração abstrata de conexões entre sistemas"
         >
           <div className="orbit orbit-one" />

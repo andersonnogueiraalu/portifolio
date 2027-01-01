@@ -35,6 +35,12 @@ export default function Interviews() {
     window.innerWidth < 760 ? "list" : "graph",
   );
   const [expanded, setExpanded] = useState<number | null>(0);
+  const triggerRef = useRef<HTMLElement | null>(null);
+  const closeButtonRef = useRef<HTMLButtonElement>(null);
+  const closeTopic = () => {
+    setSelected(null);
+    window.setTimeout(() => triggerRef.current?.focus(), 0);
+  };
   const filtered = useMemo(
     () => filterTopics(topics, query, category, level),
     [query, category, level],
@@ -48,6 +54,25 @@ export default function Interviews() {
     window.addEventListener("keydown", key);
     return () => window.removeEventListener("keydown", key);
   }, []);
+  useEffect(() => {
+    if (selected) closeButtonRef.current?.focus();
+  }, [selected]);
+  useEffect(() => {
+    if (!selected) return;
+    const dialog = document.querySelector<HTMLElement>(".topic-modal");
+    if (!dialog) return;
+    const selector = 'button:not([disabled]), [href], [tabindex]:not([tabindex="-1"])';
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key !== "Tab") return;
+      const items = [...dialog.querySelectorAll<HTMLElement>(selector)];
+      if (!items.length) return;
+      const first = items[0], last = items[items.length - 1];
+      if (event.shiftKey && document.activeElement === first) { event.preventDefault(); last.focus(); }
+      else if (!event.shiftKey && document.activeElement === last) { event.preventDefault(); first.focus(); }
+    };
+    document.addEventListener("keydown", onKeyDown);
+    return () => document.removeEventListener("keydown", onKeyDown);
+  }, [selected]);
   const positioned = useMemo(
     () =>
       topics.map((t, i) => {
@@ -263,7 +288,7 @@ export default function Interviews() {
                   role="button"
                   tabIndex={visible.has(n.id) ? 0 : -1}
                   aria-label={`Abrir tópico ${n.label}`}
-                  onClick={() => setSelected(n)}
+                  onClick={(event) => { triggerRef.current = event.currentTarget as unknown as HTMLElement; setSelected(n); }}
                   onKeyDown={(e) => {
                     if (e.key === "Enter" || e.key === " ") {
                       e.preventDefault();
@@ -351,9 +376,9 @@ export default function Interviews() {
             aria-labelledby="topic-title"
           >
             <button
-              autoFocus
+              ref={closeButtonRef}
               className="modal-close"
-              onClick={() => setSelected(null)}
+              onClick={closeTopic}
               aria-label="Fechar tópico"
             >
               <X />
@@ -395,7 +420,8 @@ export default function Interviews() {
                   .map((t) => (
                     <button
                       key={t!.id}
-                      onClick={() => {
+                      onClick={(event) => {
+                        triggerRef.current = event.currentTarget;
                         setSelected(t!);
                         setExpanded(0);
                       }}

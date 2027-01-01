@@ -1,5 +1,5 @@
 import { Routes, Route, useLocation, Link } from "react-router-dom";
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import { Layout } from "./components/Layout";
 import About from "./pages/About";
 import Projects from "./pages/Projects";
@@ -22,6 +22,7 @@ function NotFound() {
 }
 export default function App() {
   const location = useLocation();
+  const routeContent = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const pages: { [key: string]: [string, string] } = {
       "/": [
@@ -49,9 +50,11 @@ export default function App() {
     document.title = `${title} | Anderson Freitas`;
     const meta = document.querySelector('meta[name="description"]');
     if (meta) meta.setAttribute("content", description);
+    routeContent.current?.focus();
   }, [location.pathname]);
   return (
     <Layout>
+      <div ref={routeContent} tabIndex={-1} className="route-content">
       <Routes>
         <Route path="/" element={<About />} />
         <Route path="/sobre" element={<About />} />
@@ -60,6 +63,7 @@ export default function App() {
         <Route path="/contato" element={<Contact />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
+      </div>
     </Layout>
   );
 }

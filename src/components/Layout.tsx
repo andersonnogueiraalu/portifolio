@@ -1,12 +1,13 @@
 import type { ReactNode } from "react";
 import { NavLink, Link } from "react-router-dom";
 import { Moon, Sun, ArrowUpRight, Menu, X } from "lucide-react";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 export function Layout({ children }: { children: ReactNode }) {
   const [theme, setTheme] = useState(
     () => localStorage.getItem("theme") || "dark",
   );
   const [open, setOpen] = useState(false);
+  const menuButton = useRef<HTMLButtonElement>(null);
   useEffect(() => {
     document.documentElement.dataset.theme = theme;
   }, [theme]);
@@ -29,13 +30,17 @@ export function Layout({ children }: { children: ReactNode }) {
           </span>
         </Link>
         <button
+          ref={menuButton}
           className="icon-btn mobile-menu"
           onClick={() => setOpen(!open)}
           aria-label={open ? "Fechar menu" : "Abrir menu"}
+          aria-expanded={open}
+          aria-controls="primary-navigation"
         >
           {open ? <X /> : <Menu />}
         </button>
         <nav
+          id="primary-navigation"
           className={open ? "nav open" : "nav"}
           aria-label="Navegação principal"
         >
@@ -49,7 +54,10 @@ export function Layout({ children }: { children: ReactNode }) {
               key={to}
               to={to}
               end={to === "/"}
-              onClick={() => setOpen(false)}
+              onClick={() => {
+                setOpen(false);
+                menuButton.current?.focus();
+              }}
             >
               {label}
             </NavLink>
@@ -58,7 +66,8 @@ export function Layout({ children }: { children: ReactNode }) {
         <button
           className="theme-toggle"
           onClick={toggle}
-          aria-label="Alternar tema"
+          aria-label={`Ativar tema ${theme === "dark" ? "claro" : "escuro"}`}
+          aria-pressed={theme === "light"}
         >
           {theme === "dark" ? <Sun size={17} /> : <Moon size={17} />}
         </button>
